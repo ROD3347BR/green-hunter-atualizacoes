@@ -1,2 +1,3 @@
-# green-hunter-atualizacoes
-Arquivos de atualização do Green Hunter Navegador (só os arquivos da versão, sem código)
+# Green Hunter Navegador · atualizações
+
+Só os arquivos de cada versão (comprimidos e em partes), usados pela atualização automática do app. Sem código-fonte.
